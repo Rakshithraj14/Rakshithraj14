@@ -76,7 +76,7 @@
 </p>
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Rakshithraj14&show_icons=true&count_private=true&include_all_commits=true&bg_color=17130F&title_color=FFB23E&icon_color=FF5F1F&text_color=B3A79B&ring_color=FF5F1F&border_color=3B3028&border_radius=16" alt="GitHub stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Rakshithraj14&show_icons=true&count_private=true&bg_color=17130F&title_color=FFB23E&icon_color=FF5F1F&text_color=B3A79B&ring_color=FF5F1F&border_color=3B3028&border_radius=16" alt="GitHub stats" />
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rakshithraj14&layout=compact&langs_count=8&hide=php&bg_color=17130F&title_color=FFB23E&text_color=B3A79B&border_color=3B3028&border_radius=16" alt="Top languages" />
 </p>
 
