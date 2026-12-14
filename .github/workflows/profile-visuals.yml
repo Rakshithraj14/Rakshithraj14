@@ -18,6 +18,17 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - uses: yoshi389111/github-profile-3d-contrib@latest
+        id: contrib
+        continue-on-error: true   # GitHub GraphQL sometimes returns 504; retry once below
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: ./.github/forge-3d.json
+      - name: Wait before retry
+        if: steps.contrib.outcome == 'failure'
+        run: sleep 60
+      - uses: yoshi389111/github-profile-3d-contrib@latest
+        if: steps.contrib.outcome == 'failure'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
